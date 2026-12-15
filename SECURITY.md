@@ -1,3 +1,7 @@
+```
+SECURITY(7)               Manuel-1312 field tools                SECURITY(7)
+```
+
 # Security policy
 
 Thanks for helping keep these projects and their users safe.
@@ -6,7 +10,7 @@ Thanks for helping keep these projects and their users safe.
 
 Please **do not open a public issue** for security problems.
 
-- Preferred: use **GitHub private vulnerability reporting** — the *Security* tab of the affected repository → *Report a vulnerability*.
+- Preferred: use **GitHub private vulnerability reporting**: the *Security* tab of the affected repository → *Report a vulnerability*.
 - Alternative: email **nodo.automatizacion@gmail.com** with the subject `SECURITY: <repo>`.
 
 Include the affected repository and version or commit, steps to reproduce, and the impact you observed. A proof of concept helps, but is not required.

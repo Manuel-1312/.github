@@ -1,6 +1,10 @@
+```
+CONTRIBUTING(7)           Manuel-1312 field tools            CONTRIBUTING(7)
+```
+
 # Contributing
 
-Thanks for your interest! Contributions of any size are welcome — bug reports, docs fixes, ideas and code.
+Bug reports, docs fixes, ideas and code are all accepted, at any size.
 
 ## Before you start
 

@@ -1,3 +1,6 @@
+```
+CODE_OF_CONDUCT(7)        Manuel-1312 field tools         CODE_OF_CONDUCT(7)
+```
 
 # Contributor Covenant Code of Conduct
 
